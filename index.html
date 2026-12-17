@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FinChain | Blockchain Certificate Verification</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="navbar">
+        <a class="logo" href="#home"><span class="logo-icon">F</span> FinChain</a>
+        <nav>
+            <a href="#home">Home</a>
+            <a href="#issue">Issue Certificate</a>
+            <a href="#verify">Verify Certificate</a>
+        </nav>
+        <div class="network-status"><span class="status-dot"></span> Local Blockchain</div>
+    </header>
+
+    <main>
+        <section class="hero" id="home">
+            <div class="hero-content">
+                <span class="tag">BLOCKCHAIN POWERED CERTIFICATION</span>
+                <h1>Secure Certificates.<br><span>Trusted Verification.</span></h1>
+                <p>FinChain uses blockchain technology to issue and verify digital certificates securely. Every certificate is protected using cryptographic hashing.</p>
+                <div class="hero-buttons">
+                    <a href="#issue" class="btn primary-btn">Issue Certificate</a>
+                    <a href="#verify" class="btn secondary-btn">Verify Certificate</a>
+                </div>
+            </div>
+            <div class="hero-card">
+                <div class="certificate-icon">✦</div>
+                <span class="small-heading">DIGITAL CERTIFICATE</span>
+                <h2>Certificate of Achievement</h2>
+                <div class="certificate-line"></div>
+                <p>Blockchain Secured</p>
+                <div class="verified-label">✓ Cryptographically Verifiable</div>
+            </div>
+        </section>
+
+        <section class="features">
+            <article class="feature-card"><div class="feature-icon">🔐</div><h3>Secure Storage</h3><p>Certificate hashes are stored on the blockchain.</p></article>
+            <article class="feature-card"><div class="feature-icon">✓</div><h3>Easy Verification</h3><p>Verify certificate authenticity in seconds.</p></article>
+            <article class="feature-card"><div class="feature-icon">⛓</div><h3>Blockchain Powered</h3><p>Transparent and tamper-resistant verification.</p></article>
+        </section>
+
+        <section class="form-section" id="issue">
+            <div class="section-heading">
+                <span class="tag">CERTIFICATE MANAGEMENT</span>
+                <h2>Issue a Certificate</h2>
+                <p>Enter student details to register a new certificate.</p>
+            </div>
+            <div class="form-card">
+                <form id="issueForm">
+                    <div class="form-group"><label for="issueCertificateId">Certificate ID</label><input id="issueCertificateId" type="text" placeholder="Example: CERT103" required></div>
+                    <div class="form-group"><label for="issueStudentName">Student Name</label><input id="issueStudentName" type="text" placeholder="Enter student name" required></div>
+                    <div class="form-group"><label for="issueCourse">Course</label><input id="issueCourse" type="text" placeholder="Example: B.Tech CSE" required></div>
+                    <button type="submit" class="btn primary-btn full-btn" id="issueButton">Issue Certificate</button>
+                </form>
+                <div id="issueResult" class="result hidden" aria-live="polite"></div>
+            </div>
+        </section>
+
+        <section class="form-section verify-section" id="verify">
+            <div class="section-heading">
+                <span class="tag">AUTHENTICITY CHECK</span>
+                <h2>Verify a Certificate</h2>
+                <p>Check whether a certificate exists on the blockchain.</p>
+            </div>
+            <div class="form-card">
+                <form id="verifyForm">
+                    <div class="form-group"><label for="verifyCertificateId">Certificate ID</label><input id="verifyCertificateId" type="text" placeholder="Enter certificate ID" required></div>
+                    <div class="form-group"><label for="verifyStudentName">Student Name</label><input id="verifyStudentName" type="text" placeholder="Enter student name" required></div>
+                    <div class="form-group"><label for="verifyCourse">Course</label><input id="verifyCourse" type="text" placeholder="Enter course" required></div>
+                    <button type="submit" class="btn primary-btn full-btn" id="verifyButton">Verify Certificate</button>
+                </form>
+                <div id="verifyResult" class="result hidden" aria-live="polite"></div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="logo footer-logo"><span class="logo-icon">F</span> FinChain</div>
+        <p>Blockchain-Based Certificate Issuing and Verification System</p>
+        <p class="copyright">© 2026 FinChain. Built with Java, Spring Boot and Blockchain.</p>
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>
